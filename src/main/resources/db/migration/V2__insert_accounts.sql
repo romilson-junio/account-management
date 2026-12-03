@@ -1,0 +1,10 @@
+INSERT INTO account (name, document, balance, created_at) VALUES ('Maria Silva', '12345678901', 5000.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('João Souza', '23456789012', 2500.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Ana Oliveira', '34567890123', 1000.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Carlos Pereira', '45678901234', 0.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Fernanda Costa', '67890123456', 1500.75, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Rafael Almeida', '78901234567', 320.40, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Juliana Martins', '89012345678', 8000.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Bruno Carvalho', '90123456789', 75.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Camila Rocha', '10987654321', 0.00, CURRENT_TIMESTAMP);
+INSERT INTO account (name, document, balance, created_at) VALUES ('Tech Soluções Ltda', '11222333000181', 25000.00, CURRENT_TIMESTAMP);
